@@ -1,0 +1,5 @@
+node_modules/
+web/dist/
+bin/
+*.exe
+.DS_Store

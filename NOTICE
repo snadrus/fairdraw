@@ -1,0 +1,13 @@
+Fairdraw
+Copyright 2026
+
+This product is licensed under the Apache License, Version 2.0.
+
+It includes third-party software under permissive licenses:
+
+- excelize (BSD-3-Clause) — https://github.com/xuri/excelize
+- pdf.js (Apache-2.0) — https://github.com/mozilla/pdf.js
+- React (MIT) — https://github.com/facebook/react
+- IBM Plex (OFL-1.1) — https://github.com/IBM/plex
+
+No GPL-licensed dependency is required to build or run Fairdraw.
